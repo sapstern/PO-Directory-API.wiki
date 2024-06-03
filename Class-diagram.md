@@ -1,6 +1,6 @@
 <table border="0" cellspacing="0" cellpadding="0" align="LEFT">
 <tr>
-	<td><img src="https://github.com/sapstern/PO-Directory-API/assets/10392736/3079ca0c-9340-4745-be22-38412e6d8bf"/></td>
+	<td><img src="https://github.com/sapstern/PO-Directory-API/assets/10392736/c461f0cd-ccec-451b-bcd7-9236a27b8336"/></td>
 	<td><img src="https://github.com/sapstern/PO-Directory-API/assets/10392736/89b1fbf9-54c0-4ec5-b931-898df4715b45"/></td>
 	<td><img src="https://github.com/sapstern/PO-Directory-API/assets/10392736/34ae3c7d-7dfa-4816-be2e-6a7ca48bd549"/></td>
 </tr>
@@ -11,3 +11,4 @@
 </td>
 </tr>
 </table>
+
