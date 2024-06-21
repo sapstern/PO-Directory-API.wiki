@@ -27,7 +27,7 @@ Here is an overview on its main use cases:
 
 These processing options have to be used in combination with other parameters. 
 Here is an overview:
-| Parameter                          | Description  |
+|Parameter |Description|
 |----------------------------------------------------------|-------------------|
 | sourceUrl                                           |Source system URL
 | targetUrl                                            |Target system URL
