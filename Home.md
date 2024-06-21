@@ -78,7 +78,8 @@ Here is an overview:
 | isBackwards                |process list in reverse order 
 | isAllLogs                  |Log maximum true/false
 	
-
+Here is an example of a run configuration:
+java -jar PO-API-0.0.1-SNAPSHOT.jar -process ccico -sourceUser "Basic dXNlcjpwYXNzd29yZA" -targetUser "Basic dXNlcjpwYXNzd29yZA" -sourceUrl http://<pihost>:<port>/ -targetUrl http://<pihost>:<port>/ -ccSetInactive false -isReadonly false -isAllLogs true -icoIsChangeAAE true -ccHostChange false -icoIsActivate true -icoCheckAaeName ae1 -icoNewAeHostName aehost4 -icoNewAeID ae4 -icoCount 3000 -icoIsTouch false
 
 Warning: You use the program/software it at your own risk.
 
