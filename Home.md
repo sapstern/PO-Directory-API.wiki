@@ -54,7 +54,7 @@ Here is an overview:
 | icoTouch                             |Update ICO's belonging to changed cc (obsolete)
 | icoIsActivate                        |Activate changelist's during processing
 | icoCheckAaeName                      |Select only ICO's for a specific AE id eg. ae1
-| icoIsChangeAAE = "false"             |Change AE Name from ICO e.g. true/false
+| icoIsChangeAAE            |Change AE Name from ICO e.g. true/false
 | icoNewAeID                           |New AE ID eg. ae4
 | icoNewAeHostName                     |New AE name eg. aehost4
 | icoCount                             |Count ICO's
